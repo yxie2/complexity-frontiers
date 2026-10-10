@@ -1,0 +1,225 @@
+\section{Dimension bounds from a two-vertex pivot}\label{sec:dimensions}
+
+\subsection{Two dimension comparisons}
+
+We first state the degeneration argument used twice in the pivot proof.
+Only selected equations are needed; they need not generate an initial ideal.
+
+\begin{lemma}[Highest-degree comparison]\label{lem:highest}
+Let $Z\subseteq\A^p_y\times\A^q_z$ be closed, and let $f_\alpha(y,z)$
+vanish on $Z$, omitting identically zero polynomials.
+Write $f_\alpha^\star$ for the part of highest total degree
+in $y$. Then
+\[
+ \dim Z\le\dim V(f_\alpha^\star:\alpha).
+\]
+\end{lemma}
+\begin{proof}
+For an irreducible component $C$ of $Z$, take the closure $\mathscr C$ of
+\[
+ \{(ty,z,t):(y,z)\in C,\ t\ne0\}
+ \subseteq\A^{p+q}\times\A^1.
+\]
+It has dimension $\dim C+1$. Its fiber at $t=0$ is nonempty: the curve
+obtained from any fixed point of $C$ has limit $(0,z,0)$.
+The principal ideal theorem implies that this fiber has dimension at
+least $\dim C$. If $d_\alpha=\deg_y f_\alpha$, the polynomial
+$t^{d_\alpha}f_\alpha(y/t,z)$ vanishes on $\mathscr C$ and restricts at
+$t=0$ to $f_\alpha^\star$. The fiber is therefore contained in the
+displayed zero locus. Apply this to each component of $Z$.
+\end{proof}
+
+For $k\ge2$, let $\BB_k\subseteq\A^{2k}_{u,v}$ be defined by
+\begin{align}
+ u_i v_jv_\ell+u_jv_iv_\ell+u_\ell v_iv_j&=0,\label{eq:border1}\\
+ v_i u_ju_\ell+v_ju_iu_\ell+v_\ell u_iu_j&=0\label{eq:border2}
+\end{align}
+for all distinct $i,j,\ell$.
+
+\begin{lemma}[Cubic border dimension]\label{lem:border}
+If $\operatorname{char}K\ne2,3$, then
+$\dim\BB_k=\max\{k,4\}$.
+\end{lemma}
+\begin{proof}
+Stratify by the support of $v$. If at least two $v_i$ are nonzero,
+\eqref{eq:border1} forces $u$ to vanish outside that support.
+On the support put $a_i=u_i/v_i$. If the support has at least four
+elements, \eqref{eq:border1} says that every sum of three distinct $a_i$
+is zero. Subtracting such equations shows that all $a_i$ agree, and then
+$3a_i=0$ gives $u=0$. These strata have dimension at most $k$.
+
+If the support has exactly three elements, the two equations become
+$a_1+a_2+a_3=0$ and $a_1a_2+a_1a_3+a_2a_3=0$.
+After eliminating $a_3$, the latter is the nonzero equation
+$a_1^2+a_1a_2+a_2^2=0$. The ratio space has dimension one, so the stratum
+has dimension four. A support of size two leaves at most four parameters.
+If $v$ has support of size one, \eqref{eq:border2} allows at most one
+nonzero coordinate of $u$ outside that support, giving dimension at most
+three. Finally, $v=0$ gives a $k$-dimensional subspace.
+The subspace $u=0$ and the subspace on which both vectors are supported
+on two fixed coordinates give the two required lower bounds.
+\end{proof}
+
+\subsection{Pivot identities}
+
+Consider the open chart where the edge between the last two vertices is
+nonzero. Since the equations defining $\VV_h(N)$ are homogeneous, this
+chart is a product of $\Gm$ with the chart where that edge is $1$.
+In the normalized chart write
+\[
+ X=\begin{pmatrix}Y&u&v\\u^{\mathsf T}&0&1\\v^{\mathsf T}&1&0\end{pmatrix},
+ \qquad m=N-2.
+\]
+Hafnians with no indicated matrix below are taken in $Y$.
+For an even set $S\subseteq[m]$ of size $2h-2$, the equation using both
+new vertices is
+\begin{equation}\label{eq:pivot}
+ P_S=H_S+\sum_{\substack{i,j\in S\\i\ne j}}u_i v_jH_{S\sm\{i,j\}}=0.
+\end{equation}
+For an odd set $T$ of size $2h-1$, the equation using only the last vertex is
+\[
+ R_T^v=\sum_{j\in T}v_jH_{T\sm\{j\}}=0.
+\]
+Expanding by matchings gives the polynomial identity
+\begin{equation}\label{eq:cubicidentity}
+ \sum_{j\in T}v_jP_{T\sm\{j\}}-R_T^v
+ =2\sum_{\substack{i\in T\\\{j,\ell\}\subseteq T\sm\{i\}}}
+ u_iv_jv_\ell H_{T\sm\{i,j,\ell\}}.
+\end{equation}
+Indeed, the linear terms cancel, and each remaining monomial occurs
+twice, according to which of $j,\ell$ is selected in the outer sum.
+Interchanging $u$ and $v$ gives the second identity.
+
+Give the entries of $Y$ degree one and the border entries degree zero.
+The highest-degree parts of \eqref{eq:pivot} are $H_S$. The right side
+of \eqref{eq:cubicidentity} is homogeneous in $Y$ of degree $h-2$.
+Since $2$ is invertible, Lemma~\ref{lem:highest} bounds the dimension
+of the normalized chart by that of the auxiliary locus
+\begin{equation}\label{eq:auxiliary}
+ Y\in\VV_{h-1}(m),\qquad
+ \sum_{\substack{i\in T\\\{j,\ell\}\subseteq T\sm\{i\}}}
+ u_iv_jv_\ell H_{T\sm\{i,j,\ell\}}=0,
+\end{equation}
+together with the equations obtained by swapping $u$ and $v$.
+
+Fix $Y$ for which some $H_R\ne0$, with $|R|=s=2h-4$, and fix the $2s$
+border coordinates indexed by $R$. Set
+\[
+ k=m-s=N-2h+2.
+\]
+For $T=R\cup\{i,j,\ell\}$ with $i,j,\ell$ outside $R$, the highest
+degree in the remaining border variables in \eqref{eq:auxiliary} is
+$H_R$ times \eqref{eq:border1}. Its companion gives \eqref{eq:border2}.
+Every other term has degree at most two in these variables.
+A second application of Lemma~\ref{lem:highest}, followed by
+Lemma~\ref{lem:border}, bounds the entire border fiber by
+\begin{equation}\label{eq:borderfiber}
+ 2s+\max\{k,4\}.
+\end{equation}
+Thus its codimension in the $2m$ border coordinates is at least
+\begin{equation}\label{eq:bk}
+ b(k)=2k-\max\{k,4\}=
+ \begin{cases}2,&k=3,\\k,&k\ge4.\end{cases}
+\end{equation}
+These bounds are uniform in the fixed coordinates. The usual dimension
+bound for a morphism therefore applies to each of the finitely many
+strata on which a specified $H_R$ is nonzero.
+
+\subsection{The dimension induction}
+
+\begin{proof}[Proof of Theorem~\ref{thm:dimensions}]
+Induct on $h$, proving the statements for all $N$ at each step.
+For $h=1$, the equations are all edge coordinates. For any $h$, the
+case $N=2h$ is a hypersurface defined by a nonconstant hafnian.
+It remains to treat $h\ge2$ and $N\ge2h+1$.
+
+Use the normalized chart above. On the part where some $H_R\ne0$,
+the codimension of the base plus \eqref{eq:bk} bounds the codimension
+of the auxiliary locus. Explicitly, over each such base stratum $B$
+the dimension is at most $\dim B+2m-b(k)$, in the ambient space
+of dimension $D_m+2m=D_N-1$. Taking the finite union of these
+strata preserves this bound. If $N=2h+1$, then $k=3$ and induction gives
+\[
+ \codim\VV_{h-1}(N-2)+b(3)=(2h-1)+2=N.
+\]
+If $N\ge2h+2$, then $k\ge4$ and induction gives
+\[
+ \codim\VV_{h-1}(N-2)+b(k)
+ \ge\frac{k(N-3)}2+k=\frac{k(N-1)}2.
+\]
+The last expression equals $D_N-(h-1)(N-1)$.
+
+The exceptional base, where all $H_R$ vanish, is absent for $h=2$
+because $H_\varnothing=1$. For $h\ge3$ it is
+$\VV_{h-2}(N-2)$; vertex expansion shows that this locus is contained
+in $\VV_{h-1}(N-2)$. Allowing all border coordinates, induction gives
+codimension at least
+\[
+ \frac{(k+2)(N-3)}2.
+\]
+For $k\ge4$ this exceeds the required $k(N-1)/2$ by $2h-5$.
+For $k=3$ it equals $5(h-1)\ge2h+1$. Thus the same bounds hold over
+the exceptional base. Lemma~\ref{lem:highest} transfers the bounds
+to the normalized chart. Restoring the pivot adds one dimension to
+both the chart and its ambient space, leaving codimensions unchanged.
+The finitely many nonzero-edge charts cover the locus except for the
+origin, which does not increase these dimension bounds.
+
+For $N=2h+1$ there are exactly $N$ defining equations, so their
+codimension is at most $N$. This proves equality in \eqref{eq:odd}.
+For $N=2h+2$, isolate two vertices and impose the single hafnian
+equation on the other $2h$ vertices. Every other $2h$-vertex subset
+contains an isolated vertex, so its hafnian vanishes automatically.
+Thus this is a closed subset of $\VV_h(2h+2)$, with no further
+equations on the remaining edges, and it has dimension
+\[
+ \binom{2h}{2}-1=(h-1)(2h+1),
+\]
+proving sharpness in \eqref{eq:general}.
+
+Finally, the matching expansion gives
+\[
+ \frac{\partial\haf_{2n}}{\partial x_{ij}}
+ =H_{[2n]\sm\{i,j\}}.
+\]
+Hence $\Crit(\haf_{2n})=\VV_{n-1}(2n)$ as schemes defined by these
+equations. Apply the sharp case with $h=n-1$ and subtract from $D_{2n}$.
+\end{proof}
+
+\subsection{Strength and border strength}
+
+For a homogeneous form $f$ of degree at least two, define its strength
+in the \emph{product-count convention} to be the smallest $t$ such that
+\[
+ f=\sum_{i=1}^t A_iB_i,
+\]
+where the factors are homogeneous of positive degree and each product
+has degree $\deg f$. Border strength is the least $t$ for which $f$ lies
+in the Zariski closure, in the space of forms of that degree, of forms
+of strength at most $t$. These definitions are made over an algebraic
+closure. A convention that counts one less than the number of products
+subtracts one from the values below.
+
+\begin{corollary}\label{cor:strength}
+If $\operatorname{char}K\ne2,3$ and $n\ge2$, both the strength and border
+strength of $\haf_{2n}$ equal $2n-1$ in the product-count convention.
+\end{corollary}
+\begin{proof}
+The common zero locus of the $2t$ factors in a product decomposition
+is contained in $\Crit(f)$. All factors have positive degree, so the
+height theorem bounds its codimension by $2t$. It follows that
+$\codim\Crit(f)\le2t$, and Theorem~\ref{thm:dimensions} forces $t\ge2n-1$.
+Expansion at one vertex writes the hafnian as $2n-1$ edge--cofactor
+products, proving the upper bound.
+
+The same lower bound survives Zariski closure. To see this, in the
+space of degree-$n$ forms in $D=D_{2n}$ variables consider the incidence
+of a form and a projective point at which all its derivatives vanish.
+This is closed and its projection to the space of forms is proper.
+Upper semicontinuity of fiber dimension shows that the condition
+$\dim\Crit(f)\ge D-2t$ is closed whenever $D-2t>0$; if $2t\ge D$
+the corresponding codimension condition is automatic.
+For $t<2n-1$ we have $D-2t>0$, so the closure of the strength-$t$
+locus still has critical codimension at most $2t$. It cannot contain
+the hafnian.
+\end{proof}

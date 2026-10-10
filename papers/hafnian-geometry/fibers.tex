@@ -1,0 +1,344 @@
+\section{The cofactor map and its fibers}\label{sec:fibers}
+
+Throughout this section $N=2h+1$, $D=D_N$, and
+$\operatorname{char}K\ne2,3$, unless a stronger hypothesis is stated.
+We write $J_G$ for the $N\times D$ matrix of first derivatives.
+
+\subsection{The zero fiber and Jacobian strata}
+
+\begin{proposition}\label{prop:zerofiber}
+The zero fiber $F_0$ is a geometrically reduced complete intersection
+of pure dimension $D-N$. For $0\le j\le N$,
+\begin{equation}\label{eq:rankzero}
+ \dim\{Y\in F_0:\rank J_G(Y)\le j\}\le D-2N+j.
+\end{equation}
+\end{proposition}
+\begin{proof}
+Work over an algebraic closure. Add a vertex with incident edge vector
+$z\in K^N$. The resulting hafnian is
+\[
+ H(Y,z)=\sum_{i=1}^N z_iG_i(Y).
+\]
+Its critical equations are $G(Y)=0$ and $J_G(Y)^{\mathsf T}z=0$.
+By Theorem~\ref{thm:dimensions}, its critical locus in $\A^{D+N}$ has
+codimension $2N$, hence dimension $D-N$.
+Over the locally closed stratum
+$Z_j=\{Y\in F_0:\rank J_G(Y)=j\}$, the solutions in $z$ form a
+vector bundle of rank $N-j$. Consequently
+$\dim Z_j+N-j\le D-N$, proving \eqref{eq:rankzero} by taking the
+finite union of the strata of rank at most $j$.
+
+Put $R=K[x_{ij}:i<j]$, $\mathfrak m=(x_{ij}:i<j)$, and
+$I=(G_1,\ldots,G_N)$. Theorem~\ref{thm:dimensions} gives
+$\operatorname{ht}I=N$. We spell out the graded-to-local passage;
+see also \cite[Sections~1.5 and~2.1]{BrunsHerzog} for the graded
+and Cohen--Macaulay background. Since $I$ is homogeneous,
+$\dim(R/I)_{\mathfrak m}=\dim R/I=D-N$.
+The ring $R_{\mathfrak m}$ is regular local, hence Cohen--Macaulay,
+so the local criterion \cite[Lemma~10.104.2, Tag~00N7]{Stacks}
+makes $G_1,\ldots,G_N$ a regular sequence in $R_{\mathfrak m}$.
+This implies regularity in $R$: a nonzero homogeneous element in
+the kernel of multiplication by $G_j$ on $R/(G_1,\ldots,G_{j-1})$
+cannot vanish after localization at $\mathfrak m$, since a
+polynomial outside $\mathfrak m$ has nonzero constant term.
+The kernels are graded, so any nonzero kernel would contain such
+an element. Thus $F_0$ is a complete intersection, Cohen--Macaulay,
+and pure of dimension $D-N$.
+The rank-deficient locus has dimension at
+most $D-N-1$. Thus every component contains a smooth point, and the
+scheme is generically reduced. A Cohen--Macaulay scheme has no embedded
+associated primes, so generic reducedness implies reducedness,
+equivalently by the $(R_0)$ and $(S_1)$ criterion
+\cite[Tag~031R]{Stacks}.
+The argument applies after algebraic closure, proving the geometric
+assertion.
+\end{proof}
+
+\subsection{Passing from homogeneous equations to every fiber}
+
+\begin{lemma}[Homogeneous regular sequences and constant fibers]
+\label{lem:free}
+Let $R=K[x_1,\ldots,x_D]$ with its standard grading, and let
+$g_1,\ldots,g_N$ be a homogeneous regular sequence of common degree
+$h>0$. Put $B=R/(g_1,\ldots,g_N)$. Then the $g_i$ are algebraically
+independent and $R$ is a nonzero free module over $K[g_1,\ldots,g_N]$.
+For every $a\in K^N$, the ordinary degree filtration satisfies
+\begin{equation}\label{eq:grfiber}
+ \gr\bigl(R/(g_1-a_1,\ldots,g_N-a_N)\bigr)\simeq B.
+\end{equation}
+If $B$ is geometrically reduced, all these fibers are geometrically
+reduced and connected.
+\end{lemma}
+\begin{proof}
+Choose a homogeneous vector-space basis of $B$, including $1$, and
+homogeneous lifts of its elements to $R$. Let $V\subset R$ be their
+span. Give $T=K[t_1,\ldots,t_N]$ the grading $\deg t_i=h$ and define
+\[
+ \Psi:T\otimes_K V\longrightarrow R,\qquad
+ t^\alpha\otimes v\longmapsto g^\alpha v.
+\]
+Reduction modulo $(g_1,\ldots,g_N)$ and induction on degree show that
+$\Psi$ is surjective. Regularity gives
+\[
+ \operatorname{Hilb}_B(t)=(1-t^h)^N\operatorname{Hilb}_R(t).
+\]
+Thus source and target of $\Psi$ have the same finite dimension in
+each degree. The map is an isomorphism of graded $T$-modules, where
+$T$ acts on $R$ by $t_i\mapsto g_i$. In particular, the map $T\to R$
+is injective and $R$ is free over its image.
+
+Specializing $t_i=a_i$ identifies the quotient in \eqref{eq:grfiber}
+with $V$ as a vector space. An element of $R$ of degree at most $d$
+has a unique expansion in terms $g^\alpha v$ with
+$h|\alpha|+\deg v\le d$. Evaluation at $a$ therefore identifies its
+image with the span of the chosen lifts of degree at most $d$.
+The natural graded surjection $B\to\gr(R/(g-a))$ is consequently an
+isomorphism in every degree, proving \eqref{eq:grfiber} as algebras.
+
+A nonzero nilpotent in a filtered algebra has a nonzero nilpotent
+leading form. Reducedness of $B$ therefore implies reducedness of
+the fiber. If $e$ is an idempotent of positive filtration degree,
+its leading form squares to zero, which is impossible. A degree-zero
+idempotent belongs to $K$ and is $0$ or $1$. This proves connectedness.
+The same reasoning after extending the field proves the geometric
+assertions.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:fibers}]
+Apply Proposition~\ref{prop:zerofiber} and Lemma~\ref{lem:free} to
+$g_i=G_i$. Freeness proves faithful flatness and nonemptiness of every
+fiber. The associated graded algebra has dimension $D-N$, so each
+fiber does also. Freeness over $K[G_1,\ldots,G_N]$ also makes
+$G_1-a_1,\ldots,G_N-a_N$ a regular sequence, by flat base change
+from the coordinate regular sequence on $\A^N$.
+Hence it is a complete intersection
+of pure dimension $D-N$. Reducedness and connectedness follow from
+Lemma~\ref{lem:free}, also after field extension.
+
+The Hilbert series of the associated graded algebra is
+\[
+ \frac{(1-t^h)^N}{(1-t)^D}
+ =\frac{(1+t+\cdots+t^{h-1})^N}{(1-t)^{D-N}}.
+\]
+It gives degree $h^N$ for the degree filtration and thus for the
+projective closure of the affine fiber.
+
+For $j<N$, impose $G_i-a_i=0$ and all $(j+1)$-minors of $J_G$.
+The latter are homogeneous, and the highest-degree parts of the
+former are $G_i$. Lemma~\ref{lem:highest} and
+\eqref{eq:rankzero} give the claimed rank bound on every fiber.
+For $j=N$ it is the already proved dimension statement.
+\end{proof}
+
+\subsection{Target support and singularity incidence}
+
+For the rest of this section assume $\operatorname{char}K=0$, $h\ge2$,
+and $K$ algebraically closed. Vertex scaling by
+$t=(t_1,\ldots,t_N)\in(K^*)^N$ acts by $x_{ij}\mapsto t_it_jx_{ij}$.
+Writing $P=\prod_i t_i$, it transforms the cofactor vector by
+\begin{equation}\label{eq:torus}
+ G_i(t\cdot X)=\frac{P}{t_i}G_i(X).
+\end{equation}
+Every prescribed tuple of nonzero scaling factors $\delta_i$ occurs:
+choose $P$ with $P^{N-1}=\prod_i\delta_i$ and set $t_i=P/\delta_i$.
+Vertex scaling and permutation therefore identify fibers with the
+same number of nonzero target coordinates.
+
+\begin{lemma}[Support of a Jacobian relation]\label{lem:relation}
+If $\lambda^{\mathsf T}J_G(X)=0$ and $G(X)=a$, then
+$\lambda_i a_i=0$ for every $i$.
+\end{lemma}
+\begin{proof}
+Differentiate vertex scaling at the identity in direction $j$.
+Its tangent vector $E_j$ satisfies
+$dG_i(E_j)=(1-\delta_{ij})G_i$. Applying the relation yields
+$S-\lambda_j a_j=0$, where $S=\sum_i\lambda_i a_i$.
+Summing these equalities gives $(N-1)S=0$. In characteristic zero,
+$S=0$ and the conclusion follows.
+\end{proof}
+
+\begin{lemma}[A critical-locus bound for cofactor combinations]
+\label{lem:combination}
+For every nonzero $\lambda\in K^N$, the form
+$H_\lambda=\sum_i\lambda_iG_i$ satisfies
+\[
+ \codim_{\HH_N}\Crit(H_\lambda)\ge2N-4.
+\]
+\end{lemma}
+\begin{proof}
+Choose $i$ with $\lambda_i\ne0$ and restrict to the linear subspace
+$L$ on which vertex $i$ is isolated. On $L$ the form is
+$\lambda_i\haf_{N-1}$.
+For a homogeneous form $H$ of degree at least two and a linear
+subspace $L$ through the origin,
+$\Crit(H)\cap L\subseteq\Crit(H|_L)$.
+Both $\Crit(H)$ and $L$ are affine cones. Intersecting with the linear
+equations of $L$, using nonemptiness at the origin and the height
+theorem, gives
+\[
+ \dim\Crit(H)\le\dim\Crit(H|_L)+\codim L.
+\]
+Consequently $\codim\Crit(H)\ge\codim_L\Crit(H|_L)$.
+Theorem~\ref{thm:dimensions} applied to $N-1=2h$ gives the latter
+codimension as $4h-2=2N-4$.
+\end{proof}
+
+\begin{proposition}\label{prop:normal}
+If $3\le r<N$, then
+\[
+ \dim\Sing(F_a)\le D-N+3-2r.
+\]
+Every fiber with $r\ge3$ is normal and irreducible. Fibers with
+$r=N$ or $r=N-1$ are smooth.
+\end{proposition}
+\begin{proof}
+Fix a support set $I$ of size $r<N$ and let $T_I\subset\A^N$ be the
+stratum of targets with precisely that support. Consider pairs
+\[
+ (X,[\lambda]),\quad G(X)\in T_I,\quad
+ [\lambda]\in\PP(K^{[N]\sm I}),\quad dH_\lambda(X)=0.
+\]
+By Lemma~\ref{lem:combination}, this incidence has dimension at most
+\[
+ D-(2N-4)+(N-r-1)=D-N+3-r.
+\]
+It maps to $T_I$, which has dimension $r$. Equation~\eqref{eq:torus}
+acts transitively on $T_I$ and carries relations to relations, by
+scaling their coefficients inversely. Thus the fibers of this
+incidence morphism are all isomorphic. Denote the incidence by $E$.
+If $E$ is nonempty, its map to the irreducible variety $T_I$ is
+surjective, so at least one irreducible component of $E$ dominates
+$T_I$. Remove the closures of the images of the nondominating
+components. On a further nonempty open subset, the fiber-dimension
+theorem gives fiber dimension $\dim C-r$ for each dominating
+component $C$. A general fiber of $E$ therefore has dimension at
+most $\dim E-r\le D-N+3-2r$. Since all fibers are isomorphic,
+this bound holds for every fiber.
+Lemma~\ref{lem:relation} shows that its image over $a$ is exactly
+$\Sing(F_a)$, using the complete-intersection Jacobian criterion.
+This proves the estimate; if the incidence is empty the assertion
+holds as well.
+
+For $3\le r<N$ the singular locus has codimension at least $2r-3\ge3$
+in $F_a$. The complete intersection is Cohen--Macaulay and thus
+satisfies $(S_2)$, and the bound gives $(R_1)$. Serre's criterion
+\cite[Tag~031S]{Stacks} proves normality. A connected Noetherian normal scheme
+has only one irreducible component, since its distinct components
+are disjoint. Theorem~\ref{thm:fibers} therefore gives irreducibility.
+
+If $r=N$, Lemma~\ref{lem:relation} excludes any nonzero Jacobian
+relation, so the fiber is smooth, hence normal and, by connectedness,
+irreducible. If only $a_i=0$, any relation is
+supported on $i$ and would force $dG_i=0$. For distinct $i,j,k$,
+differentiating $G_i$ with respect to $x_{jk}$ deletes the edge
+$\{j,k\}$ and gives $H_{[N]\sm\{i,j,k\}}$.
+Expansion of $G_j$ at vertex $i$ therefore gives
+\begin{equation}\label{eq:singlezero}
+ G_j=\sum_{k\ne i,j}x_{ik}H_{[N]\sm\{i,j,k\}}
+     =\sum_{k\ne i,j}x_{ik}\frac{\partial G_i}{\partial x_{jk}}.
+\end{equation}
+Thus all other $G_j$ would vanish, contradicting their prescribed
+nonzero values. This proves smoothness also for $r=N-1$.
+\end{proof}
+
+\subsection{Rational charts and reducible fibers}
+
+\begin{lemma}\label{lem:level}
+For even $q\ge2$ and $c\ne0$, the hypersurface
+$\{X\in\HH_q:\haf(X)=c\}$ is smooth, irreducible, and rational.
+For $q\ge4$, the polynomial $\haf_q$ is irreducible.
+\end{lemma}
+\begin{proof}
+Expansion at a fixed vertex $i$ gives
+$\sum_{j\ne i}x_{ij}\partial_{ij}\haf=\haf$.
+Thus the nonzero level is smooth. Scaling all edges incident to
+vertex $i$ gives an isomorphism
+\[
+ \{\haf=1\}\times\Gm\ \simeq\ \{\haf\ne0\},
+\]
+whose inverse scales those edges by $1/\haf(X)$ and records
+$\haf(X)$. The right side is an open subset of an affine space,
+hence irreducible. All nonzero levels are isomorphic, proving
+irreducibility. A cofactor is nonzero somewhere on such a level,
+as can be seen at a weighted perfect matching. On that open set,
+solve for its edge variable, giving a rational parametrization.
+
+For the last assertion, expand $\haf_q$ in the $q-1$ edges at a
+vertex. Its coefficients are the maximal principal hafnians on
+$q-1$ vertices. Their ideal has height $q-1\ge3$ by
+Theorem~\ref{thm:dimensions}, so the coefficients have no common
+nonconstant factor. This linear polynomial is irreducible over the
+fraction field of the other edge variables and is primitive over
+their polynomial ring. Gauss's lemma proves irreducibility.
+\end{proof}
+
+Suppose $a_i\ne0$ and separate vertex $i$ from the even matrix $X$
+on the other $N-1$ vertices. Let $u$ be its incident edge vector.
+Define the symmetric cofactor matrix
+\begin{equation}\label{eq:cofactormatrix}
+ C_{ab}(X)=
+ \begin{cases}\haf(X\text{ with vertices }a,b\text{ deleted}),&a\ne b,\\
+ 0,&a=b.
+ \end{cases}
+\end{equation}
+The fiber equations are
+\begin{equation}\label{eq:chart}
+ \haf(X)=a_i,\qquad C(X)u=a_{[N]\sm\{i\}}.
+\end{equation}
+At a weighted perfect matching with product $a_i$, the matrix $C(X)$
+is a direct sum of invertible two-by-two blocks. Hence $\det C\ne0$
+on a nonempty open subset of $\{\haf=a_i\}$. On this open set
+\eqref{eq:chart} solves uniquely for $u$. Lemma~\ref{lem:level}
+shows that every nonzero fiber has a nonempty rational open subset.
+For the irreducible fibers of Proposition~\ref{prop:normal}, this open
+subset is dense and proves rationality.
+
+\begin{proposition}\label{prop:reducible}
+For $h\ge2$, the zero fiber and every fiber with exactly one nonzero
+target coordinate are reducible and not normal.
+\end{proposition}
+\begin{proof}
+In the zero fiber, isolate a specified vertex $i$ and impose
+$\haf(X)=0$ on the remaining $N-1$ vertices. By
+Lemma~\ref{lem:level} this is an irreducible closed subset of
+dimension
+\[
+ \binom{N-1}{2}-1=D-N,
+\]
+so it is an irreducible component: $F_0$ is pure of that dimension,
+and a proper closed subset of an irreducible component has smaller
+dimension. Denote this component by $Z_i$. If $j\ne i$, choose
+$k\notin\{i,j\}$ and take the point with $x_{jk}=1$ and every
+other edge coordinate zero. Since $h\ge2$, all degree-$h$ hafnians
+vanish there. This point belongs to $Z_i$ but not to $Z_j$, where
+every edge incident to $j$ is zero. Thus the components are distinct
+and the zero fiber is reducible.
+
+For a target supported on $i$, the same construction with
+$\haf(X)=a_i$ gives an irreducible component $u=0$ of dimension $D-N$.
+To find a point outside it, first choose $X$ to be a direct sum of
+the four-vertex bipartite block with off-diagonal bipartite matrix
+$\left(\begin{smallmatrix}1&1\\1&1\end{smallmatrix}\right)$ and a
+weighted perfect matching on the remaining vertices. This block
+has hafnian $2$ and a cofactor matrix of rank two. The full matrix
+therefore has nonzero hafnian and singular $C(X)$: its cofactor
+matrix is block diagonal, with the singular four-vertex block
+scaled by the product of the other matching weights.
+Indeed, a cross-block cofactor leaves two blocks of odd order and
+therefore has no perfect matching. Within the four-vertex block,
+the two rows in either bipartition class agree, giving a nonzero
+kernel vector.
+Scale a vertex to arrange $\haf(X)=a_i$. This preserves singularity
+of $C(X)$, since vertex scaling acts on it by invertible diagonal
+matrices and a nonzero scalar. Choose $0\ne u\in\ker C(X)$.
+Then \eqref{eq:chart} gives a point of the same fiber outside $u=0$.
+Since $u=0$ is already a component, the fiber is reducible.
+
+All these fibers are reduced and connected by
+Theorem~\ref{thm:fibers}. A normal Noetherian scheme has disjoint
+irreducible components, so a connected reducible one is not normal.
+\end{proof}
+
+Propositions~\ref{prop:normal} and \ref{prop:reducible}, together
+with the rational chart, prove the first two parts of
+Theorem~\ref{thm:geometry}. Its smoothness assertion is established next.

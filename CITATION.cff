@@ -69,6 +69,21 @@ references:
     name: Zenodo
   notes: Preprint; not peer reviewed.
 - type: article
+  title: Principal hafnian varieties and cofactor fibers
+  authors:
+  - family-names: Xie
+    given-names: Ying
+    affiliation: Kennesaw State University
+    email: yxie2@kennesaw.edu
+    orcid: https://orcid.org/0000-0002-8661-8877
+  year: 2026
+  doi: 10.5281/zenodo.23285465
+  url: https://zenodo.org/records/23285465
+  date-published: '2026-10-10'
+  publisher:
+    name: Zenodo
+  notes: Preprint; not peer reviewed.
+- type: article
   title: Principal components and singularities of orthogonal frame varieties
   authors:
   - family-names: Xie

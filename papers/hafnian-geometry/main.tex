@@ -1,0 +1,189 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,mathrsfs,booktabs,array}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\hypersetup{pdftitle={Principal hafnian varieties and cofactor fibers},pdfauthor={Ying Xie}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\DeclareMathOperator{\haf}{haf}
+\DeclareMathOperator{\Crit}{Crit}
+\DeclareMathOperator{\Sing}{Sing}
+\DeclareMathOperator{\codim}{codim}
+\DeclareMathOperator{\rank}{rank}
+\DeclareMathOperator{\gr}{gr}
+\newcommand{\A}{\mathbb A}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\Gm}{\mathbb G_m}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\VV}{\mathcal V}
+\newcommand{\BB}{\mathcal B}
+\newcommand{\sm}{\setminus}
+\title{Principal hafnian varieties and cofactor fibers}
+\author{Ying Xie\\Kennesaw State University\\\texttt{yxie2@kennesaw.edu}}
+\date{}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+We study the loci on which all principal hafnians of a prescribed size vanish.
+Over a field of characteristic different from two and three, a two-vertex
+pivot expansion gives a uniform dimension bound, with equality in the size
+that controls the critical locus of a single hafnian. In particular, the
+critical locus of the hafnian on $2n$ vertices has codimension $4n-2$ for $n\ge2$.
+Its strength and border strength, measured by the number of products, both
+equal $2n-1$. For odd $N=2h+1$, the map given by the $N$ maximal principal
+hafnians is faithfully flat, and every geometric fiber is a reduced,
+connected complete intersection of dimension $N(N-3)/2$ and degree $h^N$.
+In characteristic zero, fibers with at least three nonzero target coordinates
+are normal, irreducible, and rational. We also classify the smooth fibers:
+for $N\ge7$ they are exactly those whose targets have at most one zero
+coordinate; the five-vertex case has an additional smooth support stratum.
+Explicit characteristic-three examples show why the characteristic
+hypotheses cannot simply be removed.
+\end{abstract}
+
+\section{Introduction and main results}
+
+The hafnian is the unsigned perfect-matching polynomial of a symmetric
+matrix with zero diagonal. Its principal subhafnians define a family of
+affine varieties analogous to principal Pfaffian varieties, but with
+different dimension and singularity behavior outside characteristic two.
+We study these varieties together with the fibers of the odd-order
+cofactor map.
+
+For $N\ge2$, let $\HH_N=\A^{D_N}_K$, where $D_N=\binom N2$, with coordinates
+$x_{ij}=x_{ji}$ for $i<j$ and $x_{ii}=0$. If $S\subseteq[N]$ has even
+cardinality, set
+\[
+ H_S(X)=\haf(X[S])=\sum_{M}\prod_{\{i,j\}\in M}x_{ij},\qquad H_\varnothing=1,
+\]
+where the sum runs over perfect matchings of $S$. Write
+\[
+ \VV_h(N)=V\bigl(H_S: S\subseteq[N],\ |S|=2h\bigr),\qquad N\ge2h.
+\]
+Dimensions refer to the underlying closed sets; when reducedness or
+complete intersections are asserted, we use the schemes defined by the
+displayed equations. Geometric assertions are made after extension to an
+algebraic closure. In proofs of such assertions we therefore take $K$
+algebraically closed. The critical locus $\Crit(f)$ means the zero locus of
+all first partial derivatives in the ambient affine space.
+
+\begin{theorem}[Principal hafnian dimensions]\label{thm:dimensions}
+Suppose $\operatorname{char}K\ne2,3$. For every $h\ge1$,
+\begin{align}
+ \codim\VV_h(2h)&=1,\label{eq:single}\\
+ \codim\VV_h(2h+1)&=2h+1,\label{eq:odd}\\
+ \dim\VV_h(N)&\le(h-1)(N-1)\quad(N\ge2h+2).\label{eq:general}
+\end{align}
+Equality holds in \eqref{eq:general} when $N=2h+2$.
+Consequently, for $n\ge2$,
+\[
+ \dim\Crit(\haf_{2n})=(n-2)(2n-1),\qquad
+ \codim_{\HH_{2n}}\Crit(\haf_{2n})=4n-2.
+\]
+\end{theorem}
+
+The upper bound \eqref{eq:general} is not claimed to be an exact dimension
+formula for every $N$. Its sharpness at $N=2h+2$ is sufficient for the
+critical-locus calculation and all the fiber results below.
+
+For odd $N=2h+1$, define
+\[
+ G=(G_1,\ldots,G_N):\HH_N\longrightarrow\A^N,
+ \qquad G_i=H_{[N]\sm\{i\}}.
+\]
+Write $F_a=G^{-1}(a)$ for the scheme-theoretic fiber, and put
+$f_N=D_N-N$.
+
+\begin{theorem}[Cofactor fibers]\label{thm:fibers}
+Suppose $\operatorname{char}K\ne2,3$. The morphism $G$ is faithfully flat.
+Every geometric fiber $F_a$ is a nonempty, reduced, connected complete
+intersection of pure dimension $f_N$ and degree $h^N$.
+For $0\le j\le N$, the locus
+\[
+ \{X:G(X)=a,\ \rank J_G(X)\le j\}
+\]
+has dimension at most $D_N-2N+j$; a negative bound means the locus is empty.
+\end{theorem}
+
+The degree in this theorem is the degree of the affine fiber, equivalently
+of its closure in the standard projective completion of $\HH_N$.
+For $h=1$ the map $G$ simply permutes the three edge coordinates.
+
+\begin{theorem}[Normality and smoothness in characteristic zero]
+\label{thm:geometry}
+Suppose $\operatorname{char}K=0$, $h\ge2$, and work over an algebraic closure.
+Let $r$ be the number of nonzero coordinates of $a\in K^N$.
+\begin{enumerate}
+\item If $r\ge3$, the fiber $F_a$ is normal, irreducible, and rational.
+For $r<N$ its singular locus has dimension at most $f_N+3-2r$.
+\item If $r=0$ or $1$, the fiber is reducible and is not normal.
+\item If $N=5$, the fiber is smooth exactly when $r\in\{2,4,5\}$.
+If $N\ge7$, it is smooth exactly when $r\in\{N-1,N\}$.
+\end{enumerate}
+\end{theorem}
+
+Normality of all fibers with exactly two nonzero target coordinates is not
+asserted here. In particular, singularity in this stratum for $N\ge7$
+does not by itself decide normality.
+
+The dimension argument adapts the pivot and border method used for
+permanental varieties in \cite[Sections~2--3]{XiePermanent}. The hafnian setting requires
+two pivot vertices and an analysis of a symmetric cubic border system.
+The latter has a four-dimensional exceptional support stratum, and its
+dimension changes in characteristic three. Efimov describes the hafnian
+through a commutative analogue of the Grassmann algebra in characteristic
+zero \cite[Section~2]{Efimov}. Here we use matching expansions directly.
+All dimension and fiber arguments needed for the stated results
+are included below.
+
+Section~\ref{sec:dimensions} proves the dimension theorem and the strength
+consequence. Section~\ref{sec:fibers} treats the scheme structure of every
+fiber and proves the normality and rationality assertions.
+Section~\ref{sec:smoothness} classifies smooth fibers, and
+Section~\ref{sec:characteristic} explains the characteristic-three boundary.
+
+\input{dimensions}
+\input{fibers}
+\input{smoothness}
+\input{characteristic}
+
+\section*{Acknowledgment}
+The author thanks OpenAI's GPT-6 for assistance with exploratory calculations, proof development, code checks, and manuscript drafting. The author takes responsibility for the mathematical claims and the final manuscript.
+
+\begin{thebibliography}{9}
+\small
+\raggedright
+\bibitem{BrunsHerzog}
+W. Bruns and J. Herzog,
+\emph{Cohen--Macaulay Rings}, revised edition,
+Cambridge Studies in Advanced Mathematics \textbf{39},
+Cambridge University Press, 1998.
+\href{https://doi.org/10.1017/CBO9780511608681}{doi:10.1017/CBO9780511608681}.
+
+\bibitem{Efimov}
+D. Efimov,
+\emph{The hafnian and a commutative analogue of the Grassmann algebra},
+Electronic Journal of Linear Algebra \textbf{34} (2018), 54--60.
+\href{https://doi.org/10.13001/1081-3810.3467}{doi:10.13001/1081-3810.3467}.
+
+\bibitem{Stacks}
+The Stacks Project Authors,
+\emph{The Stacks Project}, Section 10.104 and Lemmas 10.157.3--10.157.4.
+Tags \href{https://stacks.math.columbia.edu/tag/00N7}{00N7},
+\href{https://stacks.math.columbia.edu/tag/031R}{031R}, and
+\href{https://stacks.math.columbia.edu/tag/031S}{031S}.
+
+\bibitem{XiePermanent}
+Y. Xie,
+\emph{Dimensions of permanental varieties in arbitrary size},
+preprint (2026),
+\href{https://arxiv.org/abs/2609.27320v1}{arXiv:2609.27320v1}.
+\end{thebibliography}
+\end{document}

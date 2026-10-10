@@ -35,6 +35,7 @@ depth of the methods, and potential usefulness for further research.
 | **Dimensions of permanental varieties in arbitrary size** | [Boralevi–Carlini–Michałek–Ventura, Conjecture 3.4](https://arxiv.org/html/2402.17839v2): complete intersections of maximal near-square permanents, in every size. | [Paper and reproduction guide](papers/all-size-permanents/README.md) · [PDF](papers/all-size-permanents/paper.pdf) · [LaTeX](papers/all-size-permanents/main.tex) · [Code](papers/all-size-permanents/anc/) | [Zenodo preprint](https://zenodo.org/records/22901136). |
 | **Sharp FRS and singularity thresholds for off-diagonal Gram maps** | [Casabella–Sammartano, Question 8.1](https://arxiv.org/html/2512.25058v1#S8.SS1): the exact rational-singularity threshold in characteristic zero; sharp F-rational sufficiency remains open. | [Paper and reproduction guide](papers/gram-singularity-thresholds/README.md) · [PDF](papers/gram-singularity-thresholds/paper.pdf) · [LaTeX](papers/gram-singularity-thresholds/main.tex) · [Code](papers/gram-singularity-thresholds/anc/) | [Zenodo preprint](https://zenodo.org/records/23005526). |
 | **Symmetric-determinant apolarity in odd characteristic** | NA | [Paper and reproduction guide](papers/symmetric-determinant-apolarity/README.md) · [PDF](papers/symmetric-determinant-apolarity/paper.pdf) · [LaTeX](papers/symmetric-determinant-apolarity/main.tex) · [Code](papers/symmetric-determinant-apolarity/anc/) | [Zenodo record](https://zenodo.org/records/22950380). |
+| **Principal hafnian varieties and cofactor fibers** | NA | [Paper and sources](papers/hafnian-geometry/README.md) · [PDF](papers/hafnian-geometry/hafnian_geometry.pdf) · [LaTeX](papers/hafnian-geometry/main.tex) · [Source package](papers/hafnian-geometry/hafnian_geometry_source.zip) | [Zenodo preprint](https://zenodo.org/records/23285465). |
 | **Principal components and singularities of orthogonal frame varieties** | [Casabella–Sammartano, Questions 8.1, 8.3 and 8.4](https://arxiv.org/html/2512.25058v1#S8): rationality counterexamples, defining ideals (including the first open case), and principal-component singularities in the stated families. | [Paper and reproduction guide](papers/orthogonal-frame-varieties/README.md) · [PDF](papers/orthogonal-frame-varieties/paper.pdf) · [LaTeX](papers/orthogonal-frame-varieties/main.tex) · [Code](papers/orthogonal-frame-varieties/anc/) | [Zenodo record](https://zenodo.org/records/22985617). |
 | **Strongly Exponential Sensitive Monotone Bounds in VP via Eulerian Conditioning** | [Chattopadhyay–Datta–Ghosal–Mukhopadhyay, §7](https://doi.org/10.4230/LIPIcs.ITCS.2022.39): strongly exponential sensitive monotone lower bounds; the targets here lie in VP. | [Paper and reproduction guide](papers/sensitive-monotone-vp/README.md) · [PDF](papers/sensitive-monotone-vp/paper.pdf) · [LaTeX](papers/sensitive-monotone-vp/main.tex) · [Code](papers/sensitive-monotone-vp/anc/) | [Zenodo preprint](https://zenodo.org/records/22783087). |
 | **Derivative and multiplicity loci of elementary symmetric polynomials in positive characteristic** | [Orzel, Conjecture 2.11](https://arxiv.org/html/2509.05009v3): the order-two zero-locus dimension criterion, with a correction at prime-power degrees. | [Paper and reproduction guide](papers/elementary-symmetric-loci/README.md) · [PDF](papers/elementary-symmetric-loci/paper.pdf) · [LaTeX](papers/elementary-symmetric-loci/main.tex) · [Code](papers/elementary-symmetric-loci/anc/) | [Zenodo preprint](https://zenodo.org/records/22929810). |
@@ -73,6 +74,13 @@ local-field density estimates.
 ideal of the generic symmetric determinant in every size over a field of
 odd characteristic. It gives explicit additional generators, the Hilbert
 series, and the exact weak and strong Lefschetz thresholds.
+
+**Principal hafnian varieties and cofactor fibers.** This paper gives uniform
+dimension bounds, exact critical-locus codimension and strength, and flatness
+with reduced, connected complete-intersection fibers for the odd cofactor map,
+in characteristic different from two and three. In characteristic zero it
+proves normality and rationality for targets with at least three nonzero
+coordinates and classifies all smooth fibers.
 
 **Orthogonal frame varieties.** This paper gives defining equations,
 normality and depth results for a triangular family of principal components,
@@ -301,6 +309,13 @@ separate citation below and its own machine-readable citation file.
 
 [Citation metadata](papers/symmetric-determinant-apolarity/CITATION.cff) · [Zenodo record](https://zenodo.org/records/22950380)
 
+### Principal hafnian varieties and cofactor fibers
+
+> Ying Xie. *Principal hafnian varieties and cofactor fibers*.
+> Zenodo, 2026. https://doi.org/10.5281/zenodo.23285465.
+
+[Citation metadata](papers/hafnian-geometry/CITATION.cff) · [Zenodo record](https://zenodo.org/records/23285465)
+
 ### Orthogonal frame varieties
 
 > Ying Xie. *Principal components and singularities of orthogonal frame varieties*.
@@ -352,7 +367,7 @@ separate citation below and its own machine-readable citation file.
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22878451.svg)](https://doi.org/10.5281/zenodo.22878451)
 
 The root [CITATION.cff](CITATION.cff) describes the collection and lists all
-ten papers as references. Each Zenodo link identifies the individual
+eleven papers as references. Each Zenodo link identifies the individual
 record listed with it.
 
 ## Feedback
@@ -364,7 +379,7 @@ reports, include the command and relevant software versions.
 
 ## Acknowledgment
 
-All ten manuscripts retain their acknowledgments to OpenAI GPT-6.
+All eleven manuscripts retain their acknowledgments to OpenAI GPT-6.
 Each manuscript states the assistance acknowledged for that work.
 
 ## Licenses
@@ -380,6 +395,7 @@ Manuscript-specific license notices are listed separately:
 | Permanental dimensions in arbitrary size | [CC BY 4.0 notice](papers/all-size-permanents/LICENSE.md), consistent with its Zenodo record. |
 | Gram-map FRS and singularity thresholds | [CC BY 4.0 notice](papers/gram-singularity-thresholds/LICENSE.md), consistent with its Zenodo record. |
 | Symmetric-determinant apolarity | Consult the [Zenodo record](https://zenodo.org/records/22950380) for manuscript license information. |
+| Principal hafnian varieties and cofactor fibers | [CC BY 4.0 notice](papers/hafnian-geometry/LICENSE.md), consistent with its Zenodo record. |
 | Orthogonal frame varieties | Consult the [Zenodo record](https://zenodo.org/records/22985617) for manuscript license information. |
 | Sensitive monotone bounds in VP | [CC BY 4.0 notice](papers/sensitive-monotone-vp/LICENSE.md), consistent with its Zenodo record. |
 | Elementary-symmetric derivative and multiplicity loci | [CC BY 4.0 notice](papers/elementary-symmetric-loci/LICENSE.md), consistent with its Zenodo record. |

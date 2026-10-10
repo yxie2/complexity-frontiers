@@ -1,0 +1,173 @@
+\section{Classification of smooth cofactor fibers}\label{sec:smoothness}
+
+In this section $K$ is algebraically closed of characteristic zero.
+By Proposition~\ref{prop:normal}, a target with at most one zero
+coordinate has a smooth fiber. We construct singular points in the
+remaining support strata, with an explicit exception when $N=5$.
+The origin is singular in $F_0$ for every $h\ge2$, since all entries
+of $J_G$ have positive degree.
+
+\subsection{Singular points for every support size up to \texorpdfstring{$N-2$}{N-2}}
+
+Let $N=2h+1\ge7$ and $q=N-3=2h-2$. Label the vertices by
+$1,\ldots,q,0,i,j$. Take an even hollow symmetric matrix $X$ on the
+first $q$ vertices with $\haf(X)=0$. Isolate vertex $0$ in this old
+matrix, join each of $i,j$ to the old vertices with the same vector
+$(z,1)$, and set $x_{ij}=0$. In the ordering just given the matrix is
+\begin{equation}\label{eq:singularmatrix}
+ Y=\begin{pmatrix}
+ X&0&z&z\\
+ 0^{\mathsf T}&0&1&1\\
+ z^{\mathsf T}&1&0&0\\
+ z^{\mathsf T}&1&0&0
+ \end{pmatrix}.
+\end{equation}
+All maximal principal hafnians of the old odd matrix $X\oplus[0]$
+vanish. Expansion along a new vertex therefore gives $G_i(Y)=G_j(Y)=0$.
+Moreover, the two Jacobian rows are equal: derivatives in the old
+edges agree because the border vectors agree, and derivatives in
+either border are the vanishing old cofactors. Thus
+$dG_i(Y)=dG_j(Y)$, giving a nonzero Jacobian relation.
+With $C=C(X)$ as in \eqref{eq:cofactormatrix}, matching expansion gives
+\begin{equation}\label{eq:singularvalues}
+ G_a(Y)=2(Cz)_a\quad(1\le a\le q),\qquad
+ G_0(Y)=z^{\mathsf T}Cz.
+\end{equation}
+We now arrange the support of these values.
+
+\begin{lemma}\label{lem:invertibleC}
+For every even $q\ge4$, there is a matrix $X\in\HH_q$ with
+$\haf(X)=0$, $C(X)$ invertible, and $(C(X)^{-1})_{11}\ne0$.
+\end{lemma}
+\begin{proof}
+Set every off-diagonal entry to $1$, except $x_{12}=-(q-2)$.
+Expansion at vertex $1$ gives
+\[
+ \haf(X)=(q-3)!!\bigl(x_{12}+q-2\bigr)=0.
+\]
+Put $d=(q-5)!!$, with $(-1)!!=1$, and $c=q-3$. Counting matchings
+after deleting two vertices gives $C=dB$, where $B$ has zero diagonal
+and
+\[
+ B_{12}=c,\qquad B_{ab}=c\quad(a\le2<b),\qquad
+ B_{ab}=-2\quad(3\le a<b\le q).
+\]
+For the last formula, the complete-graph count is $(q-3)!!$, and
+changing the edge $12$ subtracts $(q-1)(q-5)!!$.
+On the antisymmetric line in the first two coordinates, $B$ acts
+by $-c$. On the subspace of the last $q-2$ coordinates with sum
+zero, it acts by $2$. On vectors constant on each of the two
+blocks, its matrix is
+\[
+ c\begin{pmatrix}1&q-2\\2&-2\end{pmatrix},
+\]
+whose determinant is $-2(q-1)c^2$. All these eigenvalues and this
+determinant are nonzero. Solving in the same decomposition gives
+\begin{equation}\label{eq:inverseentry}
+ (C^{-1})_{11}=-\frac{q-2}{2d(q-3)(q-1)}\ne0.
+\end{equation}
+\end{proof}
+
+For a desired support size $2\le r\le q+1=N-2$, take this $X$.
+Choose $w$ supported on any fixed $r-1$ coordinates including $1$
+such that $w^{\mathsf T}C^{-1}w\ne0$. This is possible because
+\eqref{eq:inverseentry} makes the restricted quadratic polynomial
+nonzero, and the coordinate torus is dense in that coordinate space.
+Set $z=C^{-1}w$. Equation~\eqref{eq:singularvalues} has exactly
+$r-1$ nonzero values among $G_1,\ldots,G_q$ and also has $G_0\ne0$.
+The complete-intersection Jacobian criterion makes $Y$ a singular
+point of a fiber whose target has support size $r$.
+
+For $r=1$, instead take $X$ to be the direct sum of the four-vertex
+bipartite block with bipartite matrix
+$\left(\begin{smallmatrix}1&1\\1&-1\end{smallmatrix}\right)$ and
+unit matching edges on the remaining vertices. Its hafnian is zero.
+The cofactor matrix is supported on the first four vertices, where
+it is an invertible bipartite matrix $C_4$. The inverse $C_4^{-1}$
+has zero diagonal, as does the inverse of every invertible matrix
+of the form $\left(\begin{smallmatrix}0&B\\B^{\mathsf T}&0\end{smallmatrix}\right)$.
+Choose $w=e_1$ on these four vertices, put $z=C_4^{-1}w$ there, and
+put $z=0$ elsewhere. Then $Cz=e_1$ and
+$z^{\mathsf T}Cz=(C_4^{-1})_{11}=0$. This gives precisely one
+nonzero cofactor in \eqref{eq:singularvalues}.
+
+The torus action \eqref{eq:torus} and vertex permutations transfer
+each example to every target of the same support size. Together
+with the origin and the smoothness result of
+Proposition~\ref{prop:normal}, this proves the classification for
+$N\ge7$.
+
+\subsection{The five-vertex exception}
+
+For $N=5$, the $G_i$ are quadratic. A point is singular in its fiber
+if and only if it lies in the kernel of the Hessian matrix of
+$H_\lambda=\sum_i\lambda_iG_i$ for some $\lambda\ne0$.
+Under vertex scaling, $H_\lambda(t\cdot X)=\sum_i(P\lambda_i/t_i)G_i(X)$.
+Scaling and permutation reduce every relation to
+\[
+ H_\ell=G_1+\cdots+G_\ell,\qquad 1\le\ell\le5,
+\]
+without changing the support size of the cofactor target.
+
+Here is a complete kernel calculation. For edge coordinates $e,f$,
+the Hessian entry is $1$ if $e$ and $f$ are disjoint and the remaining
+vertex belongs to $[\ell]$; otherwise it is $0$.
+The resulting kernel equations, for every edge $e$, are
+\begin{equation}\label{eq:pencilkernel}
+ \sum_{k\in[\ell]\sm e}x_{[5]\sm(e\cup\{k\})}=0,
+\end{equation}
+where a two-element subscript denotes the corresponding edge.
+The solutions and their cofactor images are given in
+Table~\ref{tab:pencils}; unlisted edges are zero, and all displayed
+parameters are free.
+
+\begin{table}[htbp]
+\centering
+\small
+\renewcommand{\arraystretch}{1.35}
+\begin{tabular}{c c p{6.6cm} p{4.1cm}}
+\toprule
+$\ell$ & Rank & Kernel coordinates & Cofactor image\\
+\midrule
+1 & 6 & Arbitrary edges incident to vertex $1$ & $0$\\
+2 & 6 & $x_{12}=a$, $x_{1k}=-v_k$, $x_{2k}=v_k$ for $k=3,4,5$
+ & $(0,0,-2v_4v_5,$\newline$\phantom{(0,0,}{-2v_3v_5},-2v_3v_4)$\\
+3 & 8 & $x_{12}=-a-b$, $x_{13}=a$, $x_{23}=b$ & $0$\\
+4 & 8 & $x_{12}=x_{34}=b$, $x_{13}=x_{24}=a$,
+ $x_{14}=x_{23}=-a-b$ & $(0,0,0,0,$\newline$\phantom{(}2(a^2+ab+b^2))$\\
+5 & 10 & $X=0$ & $0$\\
+\bottomrule
+\end{tabular}
+\caption{Kernels of the five normalized quadratic cofactor combinations.}
+\label{tab:pencils}
+\end{table}
+
+For completeness, these kernels can be obtained without computing
+a determinant. For $\ell=1$, \eqref{eq:pencilkernel} kills all edges
+off vertex $1$. For $\ell=2$, it kills the edges among $3,4,5$ and
+sets $x_{1k}+x_{2k}=0$, leaving $x_{12}$ free. For $\ell=3$, the
+equations indexed by edges within $\{1,2,3\}$ kill $x_{45}$.
+Those indexed by $\{i,4\}$ or $\{i,5\}$ force all edges between
+$\{1,2,3\}$ and $\{4,5\}$ to vanish: they say that each pair sum
+of the three relevant entries is zero. The remaining equation is
+$x_{12}+x_{13}+x_{23}=0$.
+
+For $\ell=4$, the equations indexed by edges within $[4]$ force all
+four edges to vertex $5$ to vanish, again by pair sums.
+The four other equations say that each triangle sum within $[4]$
+is zero. Subtracting them gives equality of opposite edges; a
+triangle sum then yields the two-parameter solution in the table.
+For $\ell=5$, let $s_i=\sum_{j\ne i}x_{ij}$ and
+$S=\sum_{i<j}x_{ij}$. The equation for edge $ij$ is
+$S-s_i-s_j+x_{ij}=0$, hence $x_{ij}=s_i+s_j-S$.
+Summing over $j\ne i$ gives $s_i=3s_i-2S$, so $s_i=S$.
+Since $\sum_i s_i=2S$, this forces $3S=0$ and then all entries
+vanish. This proves the kernels and ranks in the table; direct
+matching expansion gives the displayed images.
+
+The products $(v_4v_5,v_3v_5,v_3v_4)$ have support size $0$, $1$,
+or $3$, and each occurs. The fourth row adds only support sizes
+$0$ and $1$. Thus singular points occur exactly over targets of
+support sizes $0$, $1$, and $3$. Transitivity on each support
+stratum proves the five-vertex assertion and completes
+Theorem~\ref{thm:geometry}.
