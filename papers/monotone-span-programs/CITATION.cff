@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: Please cite the manuscript in preferred-citation when using its results.
+type: software
+title: Polynomial Monotone Span Programs That Require Near-Square-Root Monotone Circuit Exponents
+authors:
+  - family-names: Xie
+    given-names: Ying
+    affiliation: Kennesaw State University
+    email: yxie2@kennesaw.edu
+    orcid: https://orcid.org/0000-0002-8661-8877
+url: https://github.com/yxie2/complexity-frontiers/tree/main/papers/monotone-span-programs
+repository-code: https://github.com/yxie2/complexity-frontiers
+preferred-citation:
+  type: article
+  title: Polynomial Monotone Span Programs That Require Near-Square-Root Monotone Circuit Exponents
+  authors:
+    - family-names: Xie
+      given-names: Ying
+      affiliation: Kennesaw State University
+      email: yxie2@kennesaw.edu
+      orcid: https://orcid.org/0000-0002-8661-8877
+  year: 2026
+  doi: 10.5281/zenodo.25224353
+  url: https://zenodo.org/records/25224353
+  date-published: '2026-12-15'
+  publisher:
+    name: Zenodo
+  notes: Preprint; not peer reviewed.

@@ -32,6 +32,7 @@ depth of the methods, and potential usefulness for further research.
 | Paper | Open problem addressed | Materials | Status |
 | --- | --- | --- | --- |
 | **Smooth slices and superquadratic border determinantal complexity of the permanent** | Superquadratic border-determinantal lower bounds for the permanent, beyond the [quadratic bound of Landsberg–Manivel–Ressayre](https://doi.org/10.4171/CMH/292). | [Paper and reproduction guide](papers/border-determinantal-permanent/README.md) · [PDF](papers/border-determinantal-permanent/paper.pdf) · [LaTeX](papers/border-determinantal-permanent/main.tex) · [Code](papers/border-determinantal-permanent/anc/) | [Zenodo preprint](https://zenodo.org/records/23108131). |
+| **Polynomial Monotone Span Programs That Require Near-Square-Root Monotone Circuit Exponents** | Can a function in NC require a near-square-root exponent for monotone circuits? The draft reaches the scale discussed by [Cavalar et al., §1.3](https://arxiv.org/pdf/2611.23109#page=9) without assuming their sunflower conjecture. | [Paper overview](papers/monotone-span-programs/README.md) · [PDF](papers/monotone-span-programs/paper.pdf) | [Zenodo preprint](https://zenodo.org/records/25224353). |
 | **Dimensions of permanental varieties in arbitrary size** | [Boralevi–Carlini–Michałek–Ventura, Conjecture 3.4](https://arxiv.org/html/2402.17839v2): complete intersections of maximal near-square permanents, in every size. | [Paper and reproduction guide](papers/all-size-permanents/README.md) · [PDF](papers/all-size-permanents/paper.pdf) · [LaTeX](papers/all-size-permanents/main.tex) · [Code](papers/all-size-permanents/anc/) | [Zenodo preprint](https://zenodo.org/records/22901136). |
 | **Sharp FRS and singularity thresholds for off-diagonal Gram maps** | [Casabella–Sammartano, Question 8.1](https://arxiv.org/html/2512.25058v1#S8.SS1): the exact rational-singularity threshold in characteristic zero; sharp F-rational sufficiency remains open. | [Paper and reproduction guide](papers/gram-singularity-thresholds/README.md) · [PDF](papers/gram-singularity-thresholds/paper.pdf) · [LaTeX](papers/gram-singularity-thresholds/main.tex) · [Code](papers/gram-singularity-thresholds/anc/) | [Zenodo preprint](https://zenodo.org/records/23005526). |
 | **Symmetric-determinant apolarity in odd characteristic** | NA | [Paper and reproduction guide](papers/symmetric-determinant-apolarity/README.md) · [PDF](papers/symmetric-determinant-apolarity/paper.pdf) · [LaTeX](papers/symmetric-determinant-apolarity/main.tex) · [Code](papers/symmetric-determinant-apolarity/anc/) | [Zenodo record](https://zenodo.org/records/22950380). |
@@ -56,6 +57,14 @@ It also determines the order of border determinantal complexity of elementary
 symmetric polynomials and gives large-characteristic extensions. Its first
 position reflects the potential significance of this asymptotic improvement
 for algebraic complexity, subject to independent review of the draft.
+
+**Near-square-root monotone circuit exponents.** This draft constructs a
+monotone language in logspace-uniform $\mathrm{NC}^2$ with polynomial-size
+monotone span programs over $\mathbb F_2$. It gives a monotone circuit size
+lower bound of $2^{\Omega(\sqrt n/(\log n\sqrt{\log\log n}))}$.
+A second construction treats every negation budget in a single language.
+The ranking reflects the size of the separation and its implications for
+circuits with limited negations.
 
 **Permanental dimensions in arbitrary size.** This paper determines the
 dimensions of proper permanental varieties in characteristic different from
@@ -286,6 +295,13 @@ separate citation below and its own machine-readable citation file.
 
 [Citation metadata](papers/border-determinantal-permanent/CITATION.cff) · [Zenodo record](https://zenodo.org/records/23108131)
 
+### Near-square-root monotone circuit exponents
+
+> Ying Xie. *Polynomial Monotone Span Programs That Require Near-Square-Root Monotone Circuit Exponents*.
+> Zenodo, 2026. [DOI 10.5281/zenodo.25224353](https://doi.org/10.5281/zenodo.25224353).
+
+[Citation metadata](papers/monotone-span-programs/CITATION.cff) · [Zenodo record](https://zenodo.org/records/25224353)
+
 ### Permanental dimensions in arbitrary size
 
 > Ying Xie. *Dimensions of permanental varieties in arbitrary size*.
@@ -367,7 +383,7 @@ separate citation below and its own machine-readable citation file.
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22878451.svg)](https://doi.org/10.5281/zenodo.22878451)
 
 The root [CITATION.cff](CITATION.cff) describes the collection and lists all
-eleven papers as references. Each Zenodo link identifies the individual
+twelve papers as references. Each Zenodo link identifies the individual
 record listed with it.
 
 ## Feedback
@@ -379,7 +395,7 @@ reports, include the command and relevant software versions.
 
 ## Acknowledgment
 
-All eleven manuscripts retain their acknowledgments to OpenAI GPT-6.
+All twelve manuscripts retain their acknowledgments to OpenAI GPT-6.
 Each manuscript states the assistance acknowledged for that work.
 
 ## Licenses
@@ -392,6 +408,7 @@ Manuscript-specific license notices are listed separately:
 | Paper | Manuscript license information |
 | --- | --- |
 | Superquadratic border determinantal complexity | [CC BY 4.0 notice](papers/border-determinantal-permanent/LICENSE.md), consistent with its Zenodo record. |
+| Near-square-root monotone circuit exponents | [CC BY 4.0 notice](papers/monotone-span-programs/LICENSE.md), consistent with its Zenodo record. |
 | Permanental dimensions in arbitrary size | [CC BY 4.0 notice](papers/all-size-permanents/LICENSE.md), consistent with its Zenodo record. |
 | Gram-map FRS and singularity thresholds | [CC BY 4.0 notice](papers/gram-singularity-thresholds/LICENSE.md), consistent with its Zenodo record. |
 | Symmetric-determinant apolarity | Consult the [Zenodo record](https://zenodo.org/records/22950380) for manuscript license information. |
