@@ -33,6 +33,7 @@ depth of the methods, and potential usefulness for further research.
 | --- | --- | --- | --- |
 | **Smooth slices and superquadratic border determinantal complexity of the permanent** | Superquadratic border-determinantal lower bounds for the permanent, beyond the [quadratic bound of Landsberg–Manivel–Ressayre](https://doi.org/10.4171/CMH/292). | [Paper and reproduction guide](papers/border-determinantal-permanent/README.md) · [PDF](papers/border-determinantal-permanent/paper.pdf) · [LaTeX](papers/border-determinantal-permanent/main.tex) · [Code](papers/border-determinantal-permanent/anc/) | [Zenodo preprint](https://zenodo.org/records/23108131). |
 | **Polynomial Monotone Span Programs That Require Near-Square-Root Monotone Circuit Exponents** | Can a function in NC require a near-square-root exponent for monotone circuits? The draft reaches the scale discussed by [Cavalar et al., §1.3](https://arxiv.org/pdf/2611.23109#page=9) without assuming their sunflower conjecture. | [Paper overview](papers/monotone-span-programs/README.md) · [PDF](papers/monotone-span-programs/paper.pdf) | [Zenodo preprint](https://zenodo.org/records/25224353). |
+| **The Wire Complexity of Approximating Parity with Constant-Depth Threshold Circuits** | How many wires are needed to approximate parity at fixed depth and fixed positive error below 1/2? The paper determines the exponent for uniform inputs and explains the limit of parity as a target for the [correlation question of Zhou and Li, §9](https://arxiv.org/pdf/2612.00239v2#page=27). | [Paper overview](papers/parity-threshold-wires/README.md) · [PDF](papers/parity-threshold-wires/paper.pdf) | [Zenodo preprint](https://zenodo.org/records/25245220). |
 | **Dimensions of permanental varieties in arbitrary size** | [Boralevi–Carlini–Michałek–Ventura, Conjecture 3.4](https://arxiv.org/html/2402.17839v2): complete intersections of maximal near-square permanents, in every size. | [Paper and reproduction guide](papers/all-size-permanents/README.md) · [PDF](papers/all-size-permanents/paper.pdf) · [LaTeX](papers/all-size-permanents/main.tex) · [Code](papers/all-size-permanents/anc/) | [Zenodo preprint](https://zenodo.org/records/22901136). |
 | **Sharp FRS and singularity thresholds for off-diagonal Gram maps** | [Casabella–Sammartano, Question 8.1](https://arxiv.org/html/2512.25058v1#S8.SS1): the exact rational-singularity threshold in characteristic zero; sharp F-rational sufficiency remains open. | [Paper and reproduction guide](papers/gram-singularity-thresholds/README.md) · [PDF](papers/gram-singularity-thresholds/paper.pdf) · [LaTeX](papers/gram-singularity-thresholds/main.tex) · [Code](papers/gram-singularity-thresholds/anc/) | [Zenodo preprint](https://zenodo.org/records/23005526). |
 | **Symmetric-determinant apolarity in odd characteristic** | NA | [Paper and reproduction guide](papers/symmetric-determinant-apolarity/README.md) · [PDF](papers/symmetric-determinant-apolarity/paper.pdf) · [LaTeX](papers/symmetric-determinant-apolarity/main.tex) · [Code](papers/symmetric-determinant-apolarity/anc/) | [Zenodo record](https://zenodo.org/records/22950380). |
@@ -65,6 +66,13 @@ lower bound of $2^{\Omega(\sqrt n/(\log n\sqrt{\log\log n}))}$.
 A second construction treats every negation budget in a single language.
 The ranking reflects the size of the separation and its implications for
 circuits with limited negations.
+
+**Approximating parity with threshold circuits.** This draft gives matching
+wire exponents at every fixed depth of at least two. The lower bound uses
+average sensitivity and allows real weights and unrestricted fan-out.
+A block construction attains the same power of $n$. At depth two the wire
+count is $\Theta(n^{3/2})$ for fixed uniform error strictly between zero
+and one half. At greater depths the bounds differ by logarithmic factors.
 
 **Permanental dimensions in arbitrary size.** This paper determines the
 dimensions of proper permanental varieties in characteristic different from
@@ -302,6 +310,13 @@ separate citation below and its own machine-readable citation file.
 
 [Citation metadata](papers/monotone-span-programs/CITATION.cff) · [Zenodo record](https://zenodo.org/records/25224353)
 
+### Approximating parity with threshold circuits
+
+> Ying Xie. *The Wire Complexity of Approximating Parity with Constant-Depth Threshold Circuits*.
+> Zenodo, 2026. [DOI 10.5281/zenodo.25245220](https://doi.org/10.5281/zenodo.25245220).
+
+[Citation metadata](papers/parity-threshold-wires/CITATION.cff) · [Zenodo record](https://zenodo.org/records/25245220)
+
 ### Permanental dimensions in arbitrary size
 
 > Ying Xie. *Dimensions of permanental varieties in arbitrary size*.
@@ -383,7 +398,7 @@ separate citation below and its own machine-readable citation file.
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22878451.svg)](https://doi.org/10.5281/zenodo.22878451)
 
 The root [CITATION.cff](CITATION.cff) describes the collection and lists all
-twelve papers as references. Each Zenodo link identifies the individual
+thirteen papers as references. Each Zenodo link identifies the individual
 record listed with it.
 
 ## Feedback
@@ -395,7 +410,7 @@ reports, include the command and relevant software versions.
 
 ## Acknowledgment
 
-All twelve manuscripts retain their acknowledgments to OpenAI GPT-6.
+All thirteen manuscripts retain their acknowledgments to OpenAI GPT-6.
 Each manuscript states the assistance acknowledged for that work.
 
 ## Licenses
@@ -409,6 +424,7 @@ Manuscript-specific license notices are listed separately:
 | --- | --- |
 | Superquadratic border determinantal complexity | [CC BY 4.0 notice](papers/border-determinantal-permanent/LICENSE.md), consistent with its Zenodo record. |
 | Near-square-root monotone circuit exponents | [CC BY 4.0 notice](papers/monotone-span-programs/LICENSE.md), consistent with its Zenodo record. |
+| Approximating parity with threshold circuits | [CC BY 4.0 notice](papers/parity-threshold-wires/LICENSE.md), consistent with its Zenodo record. |
 | Permanental dimensions in arbitrary size | [CC BY 4.0 notice](papers/all-size-permanents/LICENSE.md), consistent with its Zenodo record. |
 | Gram-map FRS and singularity thresholds | [CC BY 4.0 notice](papers/gram-singularity-thresholds/LICENSE.md), consistent with its Zenodo record. |
 | Symmetric-determinant apolarity | Consult the [Zenodo record](https://zenodo.org/records/22950380) for manuscript license information. |

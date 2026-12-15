@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: Please cite the manuscript in preferred-citation when using its results.
+type: software
+title: The Wire Complexity of Approximating Parity with Constant-Depth Threshold Circuits
+authors:
+  - family-names: Xie
+    given-names: Ying
+    affiliation: Kennesaw State University
+    email: yxie2@kennesaw.edu
+    orcid: https://orcid.org/0000-0002-8661-8877
+url: https://github.com/yxie2/complexity-frontiers/tree/main/papers/parity-threshold-wires
+repository-code: https://github.com/yxie2/complexity-frontiers
+preferred-citation:
+  type: article
+  title: The Wire Complexity of Approximating Parity with Constant-Depth Threshold Circuits
+  authors:
+    - family-names: Xie
+      given-names: Ying
+      affiliation: Kennesaw State University
+      email: yxie2@kennesaw.edu
+      orcid: https://orcid.org/0000-0002-8661-8877
+  year: 2026
+  doi: 10.5281/zenodo.25245220
+  url: https://zenodo.org/records/25245220
+  date-published: '2026-12-15'
+  publisher:
+    name: Zenodo
+  notes: Preprint; not peer reviewed.
